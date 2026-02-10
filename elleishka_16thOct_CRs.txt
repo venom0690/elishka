@@ -1,0 +1,94 @@
+
+
+Pls execute these changes 
+
+Then later on may be only some changes may be required that we will see. For now, at least get these changes done.
+
+
+1. 12 products per page in the all products section (first section on landing page). Press next for next 12 and so on 
+THIS IS DONE AUTOMATICALLY ON SCROLL DOWN IT WILL LOAD CHUNKS OF 12 PRODUCTS 
+
+
+
+2. I should be able to shuffle the products so that I can control which 12 comes first and next 12 and so on
+
+
+3. At check out stage it should say “by going ahead with this Purchase, you agree to the terms of service and privacy policy. 
+Terms of service and privacy policy should be clickable.
+THIS IS DONE
+
+
+
+4. For each product, I am mentioning the ceiling for charging delivery charges. The delivery charge should be included only 
+if purchase amount is up to the ceiling. For e.g.: if I mention thousand rupees as a ceiling and ₹150 as delivery charges, 
+then for Products priced up to thousand rupees. There should be delivery charge of ₹150 and for 1001 and above no delivery charges.
+THIS IS DONE
+
+
+5. There is no image that is being displayed in Products by type et cetera section of the landing page, please check
+PRODUCTS BY CATEGORIES WILL SHOW ONLY THE 1ST IMAGE OF THE PRODUCT THAT BELONGS TO THAT CATEGORY   3 categories 3 images are shown 
+LIKEWISE 
+PRODUCTS BY CLASSIFICATION WILL SHOW ONLY THOSE PRODUCT IMAGES THAT BELONG TO AND HAVE THAT CLASSIFICATIONS  4 classifications 4 images are shown
+ 
+
+
+6. After a customer clicks on a product tile, then I can see that the description is coming, but the specifications are not coming. 
+Please do the change so that customer can see these specifications also.
+SPECIFICATIONS are VISIBLE as entered durng the Product Creation.
+
+MATERIAL?
+added TAB in Product Detail page 
+ALSO while Product Creation the form has input for material 
+
+REVIEWS ?
+DYNAMICALLY built 
+
+
+7. The font of the description specification, et cetera, please increase it right now now it is very small
+FONT SIZE Increased
+
+8. Another thing - when updating a product, when images are changed by choosing images it doesnt give the option to chose the “Primary” pls check and do
+THIS IS DONE
+
+9. Product available in Colors - while adding products choose, while editing update, on Product Details Page show thumbnails and on selected show those images 
+COLORS 
+product detail page
+cart page 
+checkout page 
+ADMIN order-detail page 
+
+
+10.   EDIT PRODUCT 
+a. during EDIT I should be able to capture the MATERIAL details data of the product
+b. selection of primary image after new product images uploaded 
+c. allow color variation images to be uploaded 
+d. allow selection of primary image of color variant
+
+
+
+
+
+
+
+CHANGES MADE 
+
+a. Reorder home page - category, classification & than products 
+b. Payment options all removed 
+c. Admin dashboard Cleaned no static data 
+d. Color Variant from Add Products is Optional NOW 
+e. Number of images changed from 3-6 TO 1-6 
+
+
+ 
+
+Only some 12 selected products should come. I should be able to select the picks
+
+DONE 
+indexSelectedProducts
+
+
+I should be able to shuffle the products so that I can control which 12 comes first and next 12 and so on
+TO BE DONE 
+
+
+
